@@ -1,0 +1,1 @@
+{"r": 16, "lora_alpha": 32, "lora_dropout": 0.05, "lr": 0.0001, "synthetic": 3000, "real": 504, "epochs": 1, "accum": 4, "train_minutes": 65.27031037012736, "train_peak_gpu_GB": 11.178791424}

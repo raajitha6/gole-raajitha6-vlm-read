@@ -1,0 +1,8 @@
+model,setting,acc_multi,acc_multi_real,acc_single,median_latency_s,peak_gpu_GB,process_RAM_GB,usd_per_1000
+CNN,trained,0.0212,0.0238,0.02,0.0364,0.0621,1.8076,0.0037
+LLaVA-OneVision-0.5B,zero-shot,0.0,0.0,0.0,1.1171,2.7307,2.4847,0.1105
+LLaVA-OneVision-0.5B,few-shot,0.0,0.0,0.0,3.9131,9.066,2.6182,0.383
+Qwen2.5-VL-3B,zero-shot,0.0,0.0,0.03,0.4591,10.4556,4.8003,0.0485
+Qwen2.5-VL-3B,few-shot,0.0,0.0,0.01,1.1548,10.6564,4.8372,0.1194
+CNN,v3,0.7196,1.0,0.86,0.1973,2.888,6.6054,0.0191
+Qwen2.5-VL-3B,LoRA,0.0106,0.0238,0.29,1.1296,7.7942,7.9702,0.1021
