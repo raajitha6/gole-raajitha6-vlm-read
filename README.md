@@ -7,7 +7,7 @@ Open VLMs (zero-shot, few-shot, LoRA) compared with a small dedicated CNN at rea
 .
 ├── README.md
 ├── LICENSE
-├── notebooks/gole-vlm-cnn-test.ipynb   # all prompts, scripts, seeds, outputs
+├── notebooks/                        # all prompts, scripts, seeds, outputs split in 2 versions of the same notebook
 ├── src/cnn_v3.py                     # final CNN (run inside the notebook after cells 1-4)
 ├── gole/                             # gole_adapter.py, gole_vectors.json, make_vectors.mjs
 ├── results/                          # results.csv, by_condition.csv, test_set.csv, lora_hparams.json
